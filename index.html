@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>3D Image Carousel</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="wrapper">
+
+ 
+
+  <!-- Rotating Image Carousel -->
+  <div class="inner" style="--quantity: 10;">
+    <div class="card" style="--index: 0;--color-card: 142, 249, 252;">
+      <div class="img">
+        <img src="image/img1.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 1;--color-card: 142, 252, 204;">
+      <div class="img">
+       <img src="image/img2.png" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 2;--color-card: 142, 252, 157;">
+      <div class="img">
+        <img src="image/img3.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 3;--color-card: 215, 252, 142;">
+      <div class="img">
+        <img src="image/img4.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 4;--color-card: 252, 252, 142;">
+      <div class="img">
+        <img src="image/img5.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 5;--color-card: 252, 208, 142;">
+      <div class="img">
+        <img src="image/img6.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 6;--color-card: 252, 142, 142;">
+      <div class="img">
+        <img src="image/img7.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 7;--color-card: 252, 142, 239;">
+      <div class="img">
+        <img src="image/img8.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 8;--color-card: 204, 142, 252;">
+      <div class="img">
+        <img src="image/img9.JPG" alt="img">
+      </div>
+    </div>
+    <div class="card" style="--index: 9;--color-card: 142, 202, 252;">
+      <div class="img">
+        <img src="image/img10.JPG" alt="img">
+      </div>
+    </div>
+  </div>
+
+   <h1 style="color:azure; font-size: large; text-transform: uppercase;" >Obaapayin janet @ 100 Yaars</h1>
+   <!-- Large Preview Image -->
+   <div class="large-image-container">
+     <!-- <h1 style="color:azure; display: flex;justify-content: center; font-size: large; text-transform:capitalize;" >Grandma You will be remember forver</h1> -->
+     <a href="#" class="btn-shine">Grandma You will be remember forever</a>
+    <img id="largeImage"   src="image/img2.png" alt="img"/>
+  </div>
+
+  <script>
+    const cards = document.querySelectorAll('.card');
+    const largeImage = document.getElementById('largeImage');
+
+    cards.forEach(card => {
+      card.addEventListener('click', () => {
+        const img = card.querySelector('img');
+        if (img) {
+          largeImage.src = img.src;
+        }
+      });
+    });
+  </script>
+
+
+
+
+</body>
+</html>
